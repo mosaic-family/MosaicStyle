@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/christianflores/Documents/GitHub/MosaicStyle/.build/arm64-apple-macosx/debug/MosaicStyleTests.build/primary.swiftdeps"
+  },
+  "/Users/christianflores/Documents/GitHub/MosaicStyle/Tests/MosaicStyleTests/ColorTests.swift": {
+    "dependencies": "/Users/christianflores/Documents/GitHub/MosaicStyle/.build/arm64-apple-macosx/debug/MosaicStyleTests.build/ColorTests.d",
+    "object": "/Users/christianflores/Documents/GitHub/MosaicStyle/.build/arm64-apple-macosx/debug/MosaicStyleTests.build/ColorTests.swift.o",
+    "swiftmodule": "/Users/christianflores/Documents/GitHub/MosaicStyle/.build/arm64-apple-macosx/debug/MosaicStyleTests.build/ColorTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/christianflores/Documents/GitHub/MosaicStyle/.build/arm64-apple-macosx/debug/MosaicStyleTests.build/ColorTests.swiftdeps",
+    "diagnostics": "/Users/christianflores/Documents/GitHub/MosaicStyle/.build/arm64-apple-macosx/debug/MosaicStyleTests.build/ColorTests.dia"
+  }
+}

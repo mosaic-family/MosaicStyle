@@ -2,23 +2,23 @@
 import PackageDescription
 
 let package = Package(
-    name: MosaicStyle,
+    name: "MosaicStyle",
     platforms: [
         .iOS(.v17),
         .macOS(.v14),
     ],
     products: [
-        .library(name: MosaicStyle, targets: [MosaicStyle]),
+        .library(name: "MosaicStyle", targets: ["MosaicStyle"]),
     ],
     targets: [
         .target(
-            name: MosaicStyle,
-            path: Sources/MosaicStyle
+            name: "MosaicStyle",
+            path: "Sources/MosaicStyle"
         ),
         .testTarget(
-            name: MosaicStyleTests,
-            dependencies: [MosaicStyle],
-            path: Tests/MosaicStyleTests
+            name: "MosaicStyleTests",
+            dependencies: ["MosaicStyle"],
+            path: "Tests/MosaicStyleTests"
         ),
     ]
 )

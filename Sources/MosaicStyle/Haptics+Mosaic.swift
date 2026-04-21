@@ -28,7 +28,6 @@ public enum MosaicHaptic {
     /// Achievement logged, trip completed, milestone reached.
     ///
     /// Notification success — a moment of recognition without heavy celebration.
-    /// Followed by a second light impact to give it a distinct two-beat feel.
     case milestone
 
     /// Navigating through the archive — scrolling through photos, swiping
